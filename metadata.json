@@ -1,0 +1,6 @@
+{
+  "name": "STACKHAUS",
+  "description": "High-motion web development and technical SEO agency website with interactive D3 stack visualization, full-stack Admin CMS, and 7-language Gemini AI concierge.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
